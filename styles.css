@@ -1,2 +1,85 @@
 
 /* Your CSS Code here. */
+/* Commonly form css */
+body {
+	background: darkcyan;
+	justify-items: center;
+}
+
+form{
+ padding: 30px;
+ width: 100%;
+ height: auto;
+ background: white;
+ border-radius: 12px;
+ max-width: 550px;
+ margin: 50px auto;
+}
+
+legend {
+	color: darkslateblue;
+	font-weight: 900;
+	font-size: 30px;
+	margin-bottom: 20px;
+}
+
+input {
+ padding: 10px;
+ margin: 8px 0 20px 0;
+ width: 500px; 
+ border-radius: 12px;
+}
+
+label {
+	display: block;
+}
+
+select {
+	margin: 8px 0 20px 0;
+	border-radius: 12px;
+    padding: 8px 10px;
+}
+
+input:not([type="radio"]),
+select {
+    padding: 10px;
+    margin: 8px 0 16px 0;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+input[type="radio"] {
+    width: auto;
+    margin-right: 6px;
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 16px;
+}
+
+.radio-group label {
+    display: inline;
+    font-weight: 500;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: darkcyan;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background: #008b8b;
+}
